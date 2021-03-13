@@ -1,4 +1,6 @@
 # WebCat Support Articles
 
-* [Articles In Finnish - Suomenkieliset artikkelit](https://github.com/webcatfi/webcat-support-articles/fi)
+## In Finnish
+
+Tästä wikistä löydät WebCat-palvelun suomenkieliset tukiartikkelit.
 
