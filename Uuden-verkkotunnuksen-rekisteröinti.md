@@ -1,1 +1,0 @@
-# Uuden verkkotunnuksen rekisteröinti
